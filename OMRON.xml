@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="10/14/26||07:28:00" using="Simscape Multibody Link Version 7.4" from="SolidWorks 33.1.2"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="OMRON" uid="OMRON" version="521">
+<AssemblyFile name="OMRON.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="CHASSIS-1" uid="CHASSIS-1" entityUid="CHASSIS*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.14083027327507133 -0.20322378634555438 0.063753025312621503</Translation>
+</Transform>
+</Instance>
+<Instance name="WHEEL-2" uid="WHEEL-2" entityUid="WHEEL*:*Default">
+<Transform>
+<Rotation>0.63257421610303699 -0.77449974894871887 0 0.77449974894871887 0.63257421610303699 0 0 0 1</Rotation>
+<Translation>0.15083027327507126 -0.16322378634555437 0.21875302531262145</Translation>
+</Transform>
+</Instance>
+<Instance name="WHEEL-1" uid="WHEEL-1" entityUid="WHEEL*:*Default">
+<Transform>
+<Rotation>0.99371561692313459 -0.11193423374050643 0 0.11193423374050643 0.99371561692313459 0 0 0 0.99999999999999989</Rotation>
+<Translation>0.1508302732750712 -0.16322378634555432 -0.15124697468737852</Translation>
+</Transform>
+</Instance>
+<Instance name="CASTER WHEEL-3" uid="CASTER WHEEL-3" entityUid="CASTER WHEEL*:*Default">
+<Transform>
+<Rotation>0.31577761702417761 0.94883322906954093 0 -0.94883322906954093 0.31577761702417761 0 0 0 1</Rotation>
+<Translation>0.37583027327507113 -0.18822378634555431 0.19875302531262146</Translation>
+</Transform>
+</Instance>
+<Instance name="CASTER WHEEL-4" uid="CASTER WHEEL-4" entityUid="CASTER WHEEL*:*Default">
+<Transform>
+<Rotation>-0.086293254516715351 0.99626977984124032 0 -0.99626977984124032 -0.086293254516715351 0 0 0 0.99999999999999989</Rotation>
+<Translation>0.37583027327507124 -0.18822378634555437 -0.10124697468737848</Translation>
+</Transform>
+</Instance>
+<Instance name="CASTER WHEEL-1" uid="CASTER WHEEL-1" entityUid="CASTER WHEEL*:*Default">
+<Transform>
+<Rotation>0.23906454897666446 0.97100367734761128 0 -0.97100367734761128 0.23906454897666446 0 0 0 1</Rotation>
+<Translation>-0.066169726724928615 -0.18822378634555437 0.18375302531262144</Translation>
+</Transform>
+</Instance>
+<Instance name="CASTER WHEEL-2" uid="CASTER WHEEL-2" entityUid="CASTER WHEEL*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.066169726724928629 -0.18822378634555437 -0.086246974687378436</Translation>
+</Transform>
+</Instance>
+<Instance name="LIDAR-1" uid="LIDAR-1" entityUid="LIDAR*:*Default">
+<Transform>
+<Rotation>-0.531040245608836 0 0.84734659823693614 0 1 0 -0.84734659823693614 0 -0.531040245608836</Rotation>
+<Translation>-0.12816972672492835 -0.073223786345554376 0.06375302531262142</Translation>
+</Transform>
+</Instance>
+<Instance name="LOW LASER-2" uid="LOW LASER-2" entityUid="LOW LASER*:*Default">
+<Transform>
+<Rotation>-1.6653345369377348e-16 0 -1 0 1 0 1 0 -1.6653345369377348e-16</Rotation>
+<Translation>-0.15066972672492859 -0.22322378634555437 0.063753025312621503</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric1">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>0.0099999999999999256 0.040000000000000008 -0.14999999999999997</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>WHEEL-1</Uid>
+</InstancePath>
+<Position>0 0 0.059999999999999984</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>-0.075000000000000067 0.089999999999999997 -0.21499999999999997</Position>
+<Axis>-1.6136962567226117e-16 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>WHEEL-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>0.0099999999999999256 0.040000000000000008 0.14999999999999997</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>WHEEL-2</Uid>
+</InstancePath>
+<Position>0 0 0.060000000000000026</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>-0.07500000000000008 0.089999999999999997 0.15499999999999994</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>WHEEL-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric6">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>0.2349999999999999 0.015000000000000013 0.16699999999999995</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CASTER WHEEL-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>0.17299999999999996 0.029999999999999999 0.13199999999999995</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CASTER WHEEL-3</Uid>
+</InstancePath>
+<Position>0 0 -0.0030000000000000027</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric7">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>0.2349999999999999 0.015000000000000013 -0.16699999999999995</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CASTER WHEEL-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>0.17299999999999996 0.029999999999999999 -0.16799999999999995</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CASTER WHEEL-4</Uid>
+</InstancePath>
+<Position>0 0 -0.0030000000000000027</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric8">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>-0.20699999999999996 0.015000000000000013 0.16499999999999992</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CASTER WHEEL-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident8">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>-0.26899999999999996 0.029999999999999999 0.11699999999999994</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CASTER WHEEL-1</Uid>
+</InstancePath>
+<Position>0 0 -0.0030000000000000027</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric9">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>-0.20699999999999996 0.015000000000000013 -0.16499999999999992</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CASTER WHEEL-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident9">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>-0.26899999999999996 0.029999999999999999 -0.11699999999999994</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CASTER WHEEL-2</Uid>
+</InstancePath>
+<Position>0 0 0.033000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident52">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>-0.26900000000000002 0.13 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>LIDAR-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident61">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>0.26899999999999991 0 0.17000000000000007</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>LOW LASER-2</Uid>
+</InstancePath>
+<Position>0 0.01999999999999999 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident62">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>-0.28899999999999998 0 0</Position>
+<Axis>-1 0 -1.6326809185664122e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>LOW LASER-2</Uid>
+</InstancePath>
+<Position>0.075000000000000011 0.050000000000000017 -0.0025000000000000022</Position>
+<Axis>1.7347234759768056e-16 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident67">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CHASSIS-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>LOW LASER-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="CASTER WHEEL" uid="CASTER WHEEL*:*Default" version="654">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="CASTER WHEEL.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.33589605992828403</Mass>
+<CenterOfMass>0 0 0.014999999999999999</CenterOfMass>
+<Inertia>0.00033132349455222492 0.00033132349455222481 0.00060984284014803326 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="CASTER WHEEL_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="CHASSIS" uid="CHASSIS*:*Default" version="3612">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="CHASSIS.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>119.60669862328612</Mass>
+<CenterOfMass>0.023301872022153211 0.19841620005289545 4.0004212296840042e-06</CenterOfMass>
+<Inertia>4.0091876584223343 6.8991776813090357 5.9958010201975105 -0.0009093208680452028 0.00021641914943580019 0.078424783673525025</Inertia>
+</MassProperties>
+<GeometryFile name="CHASSIS_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="LIDAR" uid="LIDAR*:*Default" version="139">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="LIDAR.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.53710762400873502</Mass>
+<CenterOfMass>0 0.042498342756872677 0</CenterOfMass>
+<Inertia>0.00059103196087503319 0.00051867302011685771 0.00059103196087503319 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="LIDAR_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="LOW LASER" uid="LOW LASER*:*Default" version="1021">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="LOW LASER.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.22618065159895021</Mass>
+<CenterOfMass>0.0021852018072719935 0.016751593315757162 0.012850670411559996</CenterOfMass>
+<Inertia>0.00032010624785523288 0.00055955695213066089 0.0003491103815867595 -3.7303042981528999e-05 -7.2404328115689112e-06 -5.9751719191895087e-06</Inertia>
+</MassProperties>
+<GeometryFile name="LOW LASER_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="WHEEL" uid="WHEEL*:*Default" version="186">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="WHEEL.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.2091772029371255</Mass>
+<CenterOfMass>0 0 0.030000000000000002</CenterOfMass>
+<Inertia>0.0023541779281525217 0.0023541779281525217 0.0040660055848361111 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="WHEEL_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
