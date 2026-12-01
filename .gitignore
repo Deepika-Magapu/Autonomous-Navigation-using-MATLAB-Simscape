@@ -1,0 +1,22 @@
+
+
+# MATLAB temporary and backup files
+*.asv
+*.autosave
+*.m~
+
+# Simulink generated cache files
+slprj/
+*.slxc
+
+# MATLAB generated code folders
+codegen/
+*_grt_rtw/
+*_ert_rtw/
+
+# Previous experimental files
+old_attempts/
+
+# Operating system files
+.DS_Store
+Thumbs.db
